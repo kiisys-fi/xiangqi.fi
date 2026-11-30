@@ -20,6 +20,3 @@ Kiinalaisen shakin arvioidaan olevan maailman pelatuin lautapeli, jolla on eri l
 
 Kiinalaisen shakin ystävät Suomessa ry. – "Kiisys" perustettiin Raimo Lindroosin aloitteesta 1992. Suomessa peliä harrastavia ryhmiä ja yhdistyksiä löytyy mm. Oulusta, Järvenpäästä, Lapinjärveltä, Helsingistä, Espoosta ja Uudestakaupungista.
 
-Urheiluseuramme verkkokumppani - [Autodoc.fi](https://www.autodoc.fi/)
-
-Urheiluseurakumppani - [www.autonvaraosat24.fik](https://www.autonvaraosat24.fi/)
